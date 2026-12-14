@@ -50,7 +50,7 @@ EMAIL_DICT = {
     "ucb": ["binglis@berkeley.edu", "sam.weiller@berkeley.edu"],
     "ucsd": ["ajacobson@health.ucsd.edu", "r2barnes@health.ucsd.edu"],
     "ucsf": ["jonathan.bachman@ucsf.edu"],
-    "ucr": ["xu.chen@ucr.edu", "jason.langley@ucr.edu"],
+    "ucr": ["jason.langley@ucr.edu"],
     "ucdavis": ["scomartin@health.ucdavis.edu"],
 }
 ADMIN_EMAIL = "jbwexler@stanford.edu"
